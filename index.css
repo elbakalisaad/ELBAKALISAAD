@@ -1,0 +1,176 @@
+body{
+    font-size: larger;
+  background-image: url("Sans\ titre.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+}
+.list{
+    display: flex;
+    gap: 20PX;
+    list-style: none;
+    justify-content: center;
+    }
+.lienMenu{
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+
+}
+.lienMenu:hover{
+ font-weight: bold;
+ font-size: x-large;
+}
+.menu{
+    background-color: rgb(124, 25, 25);
+    padding: 5px;
+    
+}
+#accueil{
+    display: flex;
+    flex-direction:column ;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    margin: 8PX 90PX 0PX 90PX;
+    
+}
+.profil{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 1px rgb(130, 144, 238) solid;
+
+}
+#INFO{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     gap: 20px;
+   }
+.IMGLINK{
+   width: 30PX;
+   height: 30PX;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.INFOLIEN{
+    background-color: rgb(124, 25, 25);
+    padding: 10PX;
+    color: white;
+  border-radius: 10px;
+ 
+}
+.INFOLIEN:hover{
+ font-weight: bold;
+ font-size: x-large;
+    }
+ .texte{
+         text-decoration: none;
+    color: white;
+   
+    }
+.sep{
+    height: 2PX;
+    width:80%;
+    background-color: rgb(143, 25, 37);
+    margin: 20PX 50PX 20PX 50PX;
+}
+
+h2{
+    margin-left: 200px;
+    color:white;
+    font-style: italic;
+    text-decoration: underline;
+}
+.formationdetail{
+    margin-left: 200PX;
+    border-left: 2PX rgb(179, 42, 42)solid ;
+  padding-left: 20PX;
+
+}
+.ecole{
+    color: rgb(196, 33, 33);
+   font-style: italic;
+   font-size: larger;
+   }
+.projetsdetailts{
+    display: flex;
+    flex-direction: row;
+    gap: 10PX;
+    margin: 20PX;
+   align-items: center;
+   justify-content: center;
+    
+    
+}
+.projetscontenue{
+    background-color:rgb(124, 25, 25);
+  border-radius: 10PX;
+  text-align: center;
+  padding:10PX ;
+  text-decoration: none;
+    color: white;
+}
+.projetscontenue:hover{
+   transform: translateY(8PX);
+    box-shadow: 0 5PX 15PX rgb(185, 58, 58);
+
+}
+.compétencesdetailts{
+    display: flex;
+    flex-direction: row;
+    gap: 10PX;
+    margin: 20PX;
+   align-items: center;
+    justify-content: center;
+    
+    
+}
+.compétencescontenue{
+    background-color:rgb(124, 25, 25);
+  border-radius: 10PX;
+  text-align: center;
+  padding:40PX ;
+   text-decoration: none;
+    color: white;
+   
+   
+}
+.compétencescontenue:hover{
+   transform: translateY(8PX);
+    box-shadow: 0 5PX 15PX rgb(185, 58, 58);
+
+}
+.Contactedetailts{
+    display: flex;
+    flex-direction: row;
+    gap: 10PX;
+    margin: 20PX;
+   align-items: center;
+   justify-content: center;
+    
+    
+}
+.Contactecontenue{
+    background-color:rgb(124, 25, 25);
+  border-radius: 10PX;
+  text-align: center;
+  padding:40PX ;
+  text-decoration: none;
+    color: white;
+}
+.Contactecontenue:hover{
+   transform: translateY(8PX);
+    box-shadow: 0 5PX 15PX rgb(185, 58, 58);
+
+}
+.LINKEDIN{ 
+    text-decoration: none;
+    color: white;
+}
